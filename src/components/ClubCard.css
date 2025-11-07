@@ -1,0 +1,28 @@
+.club-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+  max-width: 300px;
+  margin: 15px;
+}
+
+.club-card h3 {
+  color: #0077b6;
+}
+
+.club-card button {
+  margin-top: 10px;
+  background-color: skyblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.club-card button:hover {
+  background-color: deepskyblue;
+}

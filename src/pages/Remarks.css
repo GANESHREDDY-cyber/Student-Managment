@@ -1,0 +1,15 @@
+.remarks-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.calendar-section {
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.selected-date {
+  margin-top: 10px;
+  color: #007acc;
+  font-weight: bold;
+}
